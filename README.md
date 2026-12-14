@@ -15,6 +15,14 @@ This project analyzes sales data using Python. It performs data cleaning, explor
 
 ---
 
+## 🚀 Live Dashboard
+
+Explore the interactive Sales Analytics Dashboard:
+
+**[Open Live Dashboard](https://python-sales-data-analysis-oyfdvnbcshrjrlrcqycdoj.streamlit.app/)**
+
+Built using Python, Streamlit, Pandas, and Matplotlib.
+
 ## 📂 Project Structure
 
 ```
